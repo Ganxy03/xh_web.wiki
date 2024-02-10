@@ -1,1 +1,2 @@
-<center style="text-align: center">&copy;Ganxy|2024</center>
+&copy;Ganxy|2024
+码到世界充满爱
