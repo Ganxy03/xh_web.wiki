@@ -1,1 +1,1 @@
-<center>&copy;Ganxy|2024</center>
+<center style="text-align: center">&copy;Ganxy|2024</center>
