@@ -1,3 +1,1 @@
-### What is footer??
-
-like this?
+&copy;Ganxy|2024
